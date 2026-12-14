@@ -10,17 +10,19 @@ I am involved in several work-in-progress projects.
 
 <h3 style="color: #2D5550;">Research Papers</h3>
 
-### Non-Native Legislators' Responses to Disasters in Their Upbringing Counties
+### Moral Legislators
 
-### Interactions <span style="color: #2563a6; font-size: 0.85em; font-weight: normal;">(with Paul Raschky)</span>
+### Representation without Votes
 
 ### Early-Life Exposure and Policy Preferences <span style="color: #2563a6; font-size: 0.85em; font-weight: normal;">(with Quoc-Anh Do)</span>
 
+### Interactions <span style="color: #2563a6; font-size: 0.85em; font-weight: normal;">(with Paul Raschky)</span>
+
 ### Intermediate LLM <span style="color: #2563a6; font-size: 0.85em; font-weight: normal;">(with Simon Angus &amp; Cynthia Huang)</span>
 
-### Religion and the Wealth of Nations after 250 Years: Rapporteur’s Report on Sascha O. Becker’s Presentation <span style="color: #2563a6; font-size: 0.85em; font-weight: normal;">(with Sinara Gharibyan)</span>
+### Religion and the Wealth of Nations: Adam Smith’s Legacy and New Questions <span style="color: #2563a6; font-size: 0.85em; font-weight: normal;">(with Sinara Gharibyan)</span>
 
-### Heterogeneous Impacts of Environmental Conditions on Health <span style="color: #2563a6; font-size: 0.85em; font-weight: normal;">(with Corey White)</span>
+### Air Pollution, Income, and Respiratory Health <span style="color: #2563a6; font-size: 0.85em; font-weight: normal;">(with Corey White)</span>
 
 ### Energy Poverty, Social Exclusion, Violence <span style="color: #2563a6; font-size: 0.85em; font-weight: normal;">(with Rajabrata Banerjee &amp; Vinod Mishra)</span>
 
